@@ -15,21 +15,25 @@
 
 ```json
 {
-  "pet_type": "개",
-  "gender": "F",
-  "neutered": 1,
-  "breed": "닥스훈트",
-  "age": 5,
-  "concerns": ["슬개골", "치과질환"]
+"pet_type": "dog",
+"age": 5,
+"gender": 0,
+"breed": 1,
+"weight": 8,
+"food_count": 1,
+"neutered": 0,
+"concerned": ["슬관절"]
 }
 ```
 | Field                  | type|
 |-------------------------|----------------------------------|
 | `pet_type`         | `string`                |
-| `gender`           | `boolean`               |
-| `neutered`           | `boolean`               |
-| `breed`           | `string`               |
 | `age`           | `int`               |
+| `gender`           | `boolean`               |
+| `breed`           | `string`               |
+| `weight`           | `int`               |
+| `food_count`           | `int`               |
+| `neutered`           | `boolean`               |
 | `concerned`           | `list`               |
 
 ## 4. Response
